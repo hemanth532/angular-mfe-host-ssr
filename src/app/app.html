@@ -1,0 +1,15 @@
+<header class="topbar">
+  <a class="wordmark" routerLink="/" aria-label="AeroDesk home">
+    <span class="wordmark-mark">AA</span>
+    <span>AeroDesk <small>OPERATIONS</small></span>
+  </a>
+  <nav aria-label="Primary navigation">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Overview</a>
+    <a routerLink="/catalog" routerLinkActive="active">Fleet catalog</a>
+  </nav>
+  <span class="live-status"><i></i> System live</span>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>

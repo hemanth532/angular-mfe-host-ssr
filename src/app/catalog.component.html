@@ -1,0 +1,6 @@
+<section class="catalog-page">
+  <div class="catalog-heading"><div><span class="kicker">FEDERATED MODULE / FLEET</span><h1>Fleet catalog</h1><p>Live aircraft and route data from the catalog microfrontend.</p></div><span class="contract">REMOTE ENTRY · :4200</span></div>
+  @if (loading()) { <div class="loading-state"><span></span> Connecting to fleet catalog...</div> }
+  @if (error()) { <div class="error-state"><strong>Catalog unavailable</strong><p>{{ error() }}</p><small>Start the remote application on port 4200 to connect this host.</small></div> }
+  <div id="remote-catalog-host" class="remote-host"></div>
+</section>
